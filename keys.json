@@ -67,5 +67,11 @@
     "merek": "Xiaomi",
     "tipe": "2201117TY",
     "exp": 0
+  },
+  "MX-DQDTN-UJHJT": {
+    "id": "42233A6F",
+    "merek": "INFINIX",
+    "tipe": "Infinix X6725C",
+    "exp": 0
   }
 }
