@@ -73,5 +73,11 @@
     "merek": "INFINIX",
     "tipe": "Infinix X6725C",
     "exp": 0
+  },
+  "MX-RGUUS-WXNVA": {
+    "id": "324ADA82",
+    "merek": "Xiaomi",
+    "tipe": "M2101K9AG",
+    "exp": 1798929292569
   }
 }
