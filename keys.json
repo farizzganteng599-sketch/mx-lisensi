@@ -64,11 +64,17 @@
   },
   "49933d32e75303038fc727fb054be35b5539b6d6d5066b9e61ed1b66f5cb65a8": {
     "oleh": "rakhagiovan-create",
-    "exp": 0
+    "exp": 0,
+    "id": "7F37B997",
+    "merek": "Xiaomi",
+    "tipe": "M2004J19C"
   },
   "4c6b90d164f26e58eac9ef08a32a615e7921cd9715af69e6ea048f8e0ee3ae6a": {
     "oleh": "rakhagiovan-create",
-    "exp": 0
+    "exp": 0,
+    "id": "42233A6F",
+    "merek": "INFINIX",
+    "tipe": "Infinix X6725C"
   },
   "a86baf2d77631123543c40fd537d2d24dedfd927ee6278c5209eefbe7490ab36": {
     "oleh": "farizzganteng599-sketch",
